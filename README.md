@@ -11,7 +11,7 @@
 | 运行 / 测试环境 | HarmonyOS 5.0.5(17) Huawei_Phone 模拟器（1260×2720，x86_64） |
 | 作品版本 | 1.0.0（bundle name：`com.lwww65.linklab`） |
 | 需求基线 | [docs/requirements.md](docs/requirements.md) |
-| 个人报告 | [鸿蒙高级应用开发工程师认证-20230313141-陆雯-期末大作业报告.docx](docs/report/鸿蒙高级应用开发工程师认证-20230313141-陆雯-期末大作业报告.docx) |
+| 个人报告 | [鸿蒙高级应用开发工程师认证-20230313141-陆雯-期末大作业报告.docx](docs/report/鸿蒙高级应用开发工程师认证-20230313141-陆雯-期末大作业报告.docx)（[PDF 预览](docs/report/鸿蒙高级应用开发工程师认证-20230313141-陆雯-期末大作业报告-预览.pdf)） |
 
 ## 1. 作品简介
 
@@ -97,7 +97,7 @@ interface Rule {
 
 ### 4.3 Preferences 分键存储
 
-HarmonyOS Preferences 单个字符串值有约 8 KB 上限，不能把规则和全部历史记录塞进一个 JSON。本项目采用：
+Preferences 是轻量级 Key-Value 存储，官方文档对容量的说明会随 API/文档版本变化：本项目目标 API 17 的本机 SDK 声明中 `MAX_VALUE_LENGTH` 的注释为 8192 字符，而当前官网最新文档显示的值上限已不同（string 16 MB、key 1024 字节）。为避免依赖边界值、也避免把全部历史记录挤进一个大 JSON，本项目仍采用**基础快照 + 单条记录分键**：
 
 | Key | 内容 |
 | --- | --- |
@@ -240,6 +240,7 @@ $hdc = "C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains
 
 - 软件需求说明书：[docs/requirements.md](docs/requirements.md)（开发前基线；实现中按滑块取值范围将“冬夜归寝”的光照/温度调整到 16.0℃ / 20 lx，见变更记录）
 - 个人报告：[docs/report/鸿蒙高级应用开发工程师认证-20230313141-陆雯-期末大作业报告.docx](docs/report/鸿蒙高级应用开发工程师认证-20230313141-陆雯-期末大作业报告.docx)
+- 个人报告 PDF 预览（仅便于阅读，正式提交用 Word）：[docs/report/…-预览.pdf](docs/report/鸿蒙高级应用开发工程师认证-20230313141-陆雯-期末大作业报告-预览.pdf)
 - 测试与验收证据：[docs/evidence](docs/evidence)
 - 运行截图：[docs/screenshots](docs/screenshots)
 - 运行录屏：[docs/recording/demo-run.mp4](docs/recording/demo-run.mp4)

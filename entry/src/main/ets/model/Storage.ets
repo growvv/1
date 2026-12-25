@@ -8,7 +8,10 @@ export const STORE_NAME: string = 'suguang_link_lab';
 export const BASE_KEY: string = 'lab_base_v1';
 export const LOG_INDEX_KEY: string = 'lab_log_index_v1';
 export const LOG_KEY_PREFIX: string = 'lab_run_';
-/** 保守的自检阈值：HarmonyOS Preferences 单个字符串值约 8 KB 上限。 */
+/**
+ * 保守自检阈值（字节）：API 17 本机 SDK 的 MAX_VALUE_LENGTH 注释为 8192 字符；
+ * 官网文档对上限的口径随后续版本变化，这里以 8000 UTF-8 字节做与版本无关的保守校验。
+ */
 export const PREF_VALUE_GUARD: number = 8000;
 
 function splitIds(raw: string): string[] {
