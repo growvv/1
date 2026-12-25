@@ -1,0 +1,246 @@
+﻿start ability successfully.
+
+OHOS_REPORT_SUM: 12
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_high_temperature_cools_at_30
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_high_temperature_cools_at_30
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_summer_night_scenario_conflict_and_order
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_summer_night_scenario_conflict_and_order
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_rainy_afternoon_fan_conflict
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_rainy_afternoon_fan_conflict
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_sunny_noon_partial_override_keeps_other_action
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_sunny_noon_partial_override_keeps_other_action
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_winter_night_only_soft_light
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_winter_night_only_soft_light
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_any_mode_accepts_one_of_two_conditions
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_any_mode_accepts_one_of_two_conditions
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_disabled_rule_is_skipped_and_traced
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_disabled_rule_is_skipped_and_traced
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_equal_priority_smaller_id_wins
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_equal_priority_smaller_id_wins
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_same_action_is_deduplicated_without_conflict
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_same_action_is_deduplicated_without_conflict
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_second_run_is_idempotent
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_second_run_is_idempotent
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_default_environment_matches_none
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_default_environment_matches_none
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_sort_rules_priority_desc_then_id_asc
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_sort_rules_priority_desc_then_id_asc
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineNormal
+OHOS_REPORT_STATUS: suiteconsuming=42
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 12, Failure: 0, Error: 0, Pass: 12, Ignore: 0
+OHOS_REPORT_CODE: 0
+OHOS_REPORT_STATUS: taskconsuming=42
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.
+

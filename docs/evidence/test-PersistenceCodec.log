@@ -1,0 +1,208 @@
+﻿start ability successfully.
+
+OHOS_REPORT_SUM: 10
+OHOS_REPORT_STATUS: class=PersistenceCodec
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_state_roundtrip_keeps_rules_devices_and_report
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_state_roundtrip_keeps_rules_devices_and_report
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=12
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_report_roundtrip_keeps_steps_conflicts_and_traces
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_report_roundtrip_keeps_steps_conflicts_and_traces
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_rejects_corrupt_json_and_empty_input
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_rejects_corrupt_json_and_empty_input
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_rejects_unsupported_schema_version
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_rejects_unsupported_schema_version
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_rejects_state_with_invalid_rule
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_rejects_state_with_invalid_rule
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_rejects_invalid_environment_values
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=codec_rejects_invalid_environment_values
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=base_snapshot_excludes_logs_and_keeps_counters
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=base_snapshot_excludes_logs_and_keeps_counters
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=base_snapshot_stays_under_preferences_value_budget
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=base_snapshot_stays_under_preferences_value_budget
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=scenario_reports_fit_one_preferences_value
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=scenario_reports_fit_one_preferences_value
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=utf8_byte_length_counts_chinese_and_ascii
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=utf8_byte_length_counts_chinese_and_ascii
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6
+
+
+OHOS_REPORT_STATUS: class=PersistenceCodec
+OHOS_REPORT_STATUS: suiteconsuming=44
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 10, Failure: 0, Error: 0, Pass: 10, Ignore: 0
+OHOS_REPORT_CODE: 0
+OHOS_REPORT_STATUS: taskconsuming=44
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.
+

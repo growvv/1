@@ -1,0 +1,208 @@
+﻿start ability successfully.
+
+OHOS_REPORT_SUM: 10
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_temperature_gte_30_is_inclusive
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_temperature_gte_30_is_inclusive
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_r06_needs_both_conditions_at_their_edges
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_r06_needs_both_conditions_at_their_edges
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_illuminance_edges_for_light_rules
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_illuminance_edges_for_light_rules
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_pm25_75_triggers_purifier
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_pm25_75_triggers_purifier
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_compare_operators_respect_equality
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_compare_operators_respect_equality
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_normalize_clamps_upper_limits
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_normalize_clamps_upper_limits
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_normalize_clamps_lower_limits
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_normalize_clamps_lower_limits
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_normalize_rounds_to_slider_step
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_normalize_rounds_to_slider_step
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_normalize_keeps_exact_bounds
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_normalize_keeps_exact_bounds
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_winter_scenario_exact_soft_light_threshold
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=10
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_winter_scenario_exact_soft_light_threshold
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineBoundary
+OHOS_REPORT_STATUS: suiteconsuming=27
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 10, Failure: 0, Error: 0, Pass: 10, Ignore: 0
+OHOS_REPORT_CODE: 0
+OHOS_REPORT_STATUS: taskconsuming=27
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.
+

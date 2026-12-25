@@ -1,0 +1,284 @@
+﻿start ability successfully.
+
+OHOS_REPORT_SUM: 14
+OHOS_REPORT_STATUS: class=ValidationExceptions
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=valid_default_rules_all_pass
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=valid_default_rules_all_pass
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_empty_rule_name_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_empty_rule_name_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_too_long_rule_name_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_too_long_rule_name_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_priority_out_of_range_or_fraction_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_priority_out_of_range_or_fraction_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_priority_1_and_10_are_valid
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_priority_1_and_10_are_valid
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_condition_threshold_out_of_metric_range_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_condition_threshold_out_of_metric_range_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_action_level_out_of_device_range_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_action_level_out_of_device_range_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_duplicate_device_actions_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_duplicate_device_actions_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_empty_conditions_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_empty_conditions_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_more_than_two_conditions_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_more_than_two_conditions_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_missing_actions_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_missing_actions_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_duplicate_rule_name_detected_except_self
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_duplicate_rule_name_detected_except_self
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=next_rule_id_handles_empty_default_and_gaps
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=next_rule_id_handles_empty_default_and_gaps
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_non_finite_environment_falls_back_to_lower_bound
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=14
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=invalid_non_finite_environment_falls_back_to_lower_bound
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=ValidationExceptions
+OHOS_REPORT_STATUS: suiteconsuming=19
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 14, Failure: 0, Error: 0, Pass: 14, Ignore: 0
+OHOS_REPORT_CODE: 0
+OHOS_REPORT_STATUS: taskconsuming=19
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.
+
